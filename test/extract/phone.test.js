@@ -1,21 +1,7 @@
+import { test, describe } from 'node:test'
 import assert from 'node:assert'
 import { extractPhoneNumbers } from '../../src/extract/src/phone.js'
 import { extract } from '../../src/extract/index.js'
-
-function test(name, fn) {
-  try {
-    fn()
-    console.log(`✔ ${name}`)
-  } catch (err) {
-    console.error(`✖ ${name}`)
-    throw err
-  }
-}
-
-function describe(name, fn) {
-  console.log(`\n${name}`)
-  fn()
-}
 
 describe('extractPhoneNumbers', () => {
   test('extracts international and NANP phone numbers into ContactPoint JSON-LD objects', () => {
