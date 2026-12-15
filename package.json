@@ -1,0 +1,8 @@
+{
+  "name": "test_auto_agent",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node test/extract/phone.test.js test/extract/url.test.js"
+  }
+}
