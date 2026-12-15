@@ -1,5 +1,4 @@
-
-export c onst list = {
+export const list = {
 }
 
 export default list
